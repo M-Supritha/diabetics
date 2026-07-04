@@ -27,12 +27,12 @@ This project uses Machine Learning algorithms to analyze medical data and predic
 
 The project uses a diabetes dataset containing medical attributes such as:
 
-Glucose Level
-Blood Pressure
-BMI
-Insulin
-Age
-Pregnancies
+- Glucose Level
+- Blood Pressure
+- BMI
+- Insulin
+- Age
+- Pregnancies
 
 ## 📈 Machine Learning Model
 
@@ -42,16 +42,16 @@ This project uses the Naive Bayes algorithm for diabetes prediction.
 
 The project includes:
 
-Diabetes_Report.pdf
-Jupyter Notebook analysis
-Trained ML model
+= Diabetes_Report.pdf
+- Jupyter Notebook analysis
+- Trained ML model
 
 ## 👩‍💻 Author
 
 Supritha M
 
 ## ⭐ Future Improvements
-Improve prediction accuracy
-Add more ML models
-Deploy online
-Enhance UI/UX
+- Improve prediction accuracy
+- Add more ML models
+- Deploy online
+- Enhance UI/UX
